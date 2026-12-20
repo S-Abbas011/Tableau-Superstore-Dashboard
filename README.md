@@ -1,6 +1,4 @@
 # Tableau-Superstore-Dashboard
-Sales Performance Analysis using Tableau
-# Tableau Superstore Dashboard
 
 ## Project Overview
 This project focuses on analyzing Sample Superstore sales data using Tableau. It provides interactive dashboards to understand business performance, profitability, regional trends, customer performance, and product categories.
