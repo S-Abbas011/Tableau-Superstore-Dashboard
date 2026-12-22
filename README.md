@@ -33,3 +33,7 @@ This project focuses on analyzing Sample Superstore sales data using Tableau. It
 - Evaluate category and sub-category profitability.
 - Present business insights through interactive dashboards.
 
+## Dashboard Preview
+![Tableau Sales Dashboard]()
+
+
