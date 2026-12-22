@@ -34,6 +34,6 @@ This project focuses on analyzing Sample Superstore sales data using Tableau. It
 - Present business insights through interactive dashboards.
 
 ## Dashboard Preview
-![Tableau Sales Dashboard]()
+![Tableau Sales Dashboard](https://github.com/S-Abbas011/Tableau-Superstore-Dashboard/blob/main/My_Tableau_Dashboard%20pdf%201.pdf)
 
 
